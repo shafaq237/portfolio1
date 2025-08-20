@@ -1,0 +1,243 @@
+
+body, html {
+  height: 100%;
+  margin: 0;
+}
+.navbar {
+    display: flex;                /* Places logo and links side by side */
+    justify-content: space-between; /* Space between logo and links */
+    color: aliceblue;
+    position: relative;
+    background-color: #333;
+    align-items: stretch;
+    height: 60px;           /* Fixed navbar height */
+}
+
+.logo{
+    font-size: 17px;
+    font-weight: bold;
+    align-items: center;   
+    padding: 0px 19px;
+    display: flex;  
+}   
+.links{
+    display: flex;              /* Places links in a row */
+    align-items: stretch;      /* Stretch links to fill navbar height */
+   
+}
+
+a{
+  text-decoration: none;  /* Remove underline from links */
+  color: #f2f2f2;
+  text-align: center;
+  align-items: center; /* Center text vertically */
+  font-size: 17px;
+  display: block;
+  padding: 0 19px;         /* Only horizontal padding */ 
+  display: flex;           /* Center text vertically */
+  height: 100%;            /* Fill navbar height */
+}
+.topnav .icon {   /*responsiveness*/
+  display: none;
+}
+.links a:hover { 
+  background-color: #ffffff;
+  color: rgb(15, 14, 14);
+}
+
+.heroimg{
+      background-image: linear-gradient(rgba(115, 104, 104, 0.5), rgba(145, 107, 107, 0.5)), url("hee.jpeg");
+      height: 50%;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      position: relative;
+}
+.herotext{
+    text-align: center;
+   position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+.herotext button{
+   border: none;
+  outline: 0;
+  display: inline-block;
+  padding: 10px 25px;
+  color: rgb(249, 245, 245);
+  background-color: #0f0f0f;
+  cursor: pointer;
+   border-radius: 5px;
+}
+.herotext button a {
+  color: inherit; /* Inherit color from parent */
+  text-decoration: none; /* Remove underline */
+}
+.herotext button:hover {
+  background-color: #f5f1f1;
+  color: black;
+}
+
+#projects {
+  padding: 40px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+#projects h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.project {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.project img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.project h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.project p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.project a {
+ border: none;
+  outline: 0;
+  display: inline-block;
+  padding: 10px 25px;
+  color: rgb(249, 245, 245);
+  background-color: #0f0f0f;
+  cursor: pointer;
+   border-radius: 5px;
+  
+}
+
+.project a:hover {
+  background: #555;
+  color: #f8f7f7;
+}
+
+
+.about-section {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1000px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.about-image {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+}
+
+.about-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #333;
+}
+
+.about-text {
+    flex: 2;
+    padding: 20px;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+.contact-section {
+    padding: 60px 20px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contact-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #ddd;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.contact-form button {
+    padding: 12px;
+    border: none;
+    background-color: #f2f2f2;
+    color: #333;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #555;
+    color: white;
+}
+
+
+
+

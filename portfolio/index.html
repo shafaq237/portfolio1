@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>portfolio</title>
+</head>
+<body>
+    <section class="navbar">
+            <div class="logo">My Portfolio</div>
+            <div class="links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i> 
+  </a> 
+                
+            </div>
+    </section>
+    <div class="heroimg">
+      <div class="herotext">
+         <h1 style="font-size:50px">I am Shafaq SAK</h1>
+         <p>And I'm a Web developer</p>
+         <button><a href="#contact">Hire me</a></button>
+
+        </div>
+
+    </div>
+
+    <section id="projects">
+  <h2>My Projects</h2>
+
+  <div class="project">
+    <img src="kalopsiascr.jpg" alt="Kalopsia Project Screenshot">
+    <h3>Kalopsia</h3>
+    <p>
+      Kalopsia is a prototype website built for my friend Malalai’s entrepreneurship idea. 
+      It’s still in progress, but it showcases a creative brand concept.
+    </p>
+    <p><strong>Tech Used:</strong> HTML, CSS, JavaScript</p>
+    <a href="https://shafaq237.github.io/kalopsia-prototype/" target="_blank"> Live Demo</a>
+    <a href="https://github.com/shafaq237/kalopsia-prototype" target="_blank"> Source Code</a>
+  </div>
+</section>
+
+
+
+
+
+
+
+   <section id="about" class="about-section">
+    <div class="about-container">
+        <div class="about-image">
+            <img src="me.jpg" alt="Shafaq SAK">
+        </div>
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>
+                Hi! I’m <strong>Shafaq SAK</strong>, a passionate web developer who loves
+                crafting clean, responsive, and modern websites. I believe every
+                digital experience should be both functional and beautiful.
+            </p>
+            <p>
+                My goal is to help bring creative ideas to life through code, combining
+                aesthetics with performance for the best user experience.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="contact-section">
+    <h2>Contact Me</h2>
+    <p>If you’d like to work together or just say hi, feel free to send me a message!</p>
+
+    <form class="contact-form" action="#" method="post">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+
+</body>
+</html>
